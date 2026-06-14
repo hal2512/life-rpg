@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092188330128",
+    "project_id": "life-rpg-a4433",
+    "storage_bucket": "life-rpg-a4433.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092188330128:android:ada1b4c691a68b5497a015",
+        "android_client_info": {
+          "package_name": "com.htet.life_rpg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Vas2xYx7xtkWWQnCw41YGVF0CgmTagU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
